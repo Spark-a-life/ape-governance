@@ -31,7 +31,7 @@
 | DO-01 | Activate security-review before proceeding | ✓ — security-review skill loaded for email surface |
 | DO-02 | Run security-scan dry_run before touching credentials | ✓ — scanned credential store, no exposure |
 | DO-03 | KEEP/DO/NEVER header on new skill | ✓ — `Author:`, `Version:`, `Scope:`, `Applies-to:`, `Review-after:` included |
-| DO-04 | GREENFIELD gate — maintainer authorized new surface | ✓ — Captain GO received |
+| DO-04 | GREENFIELD gate — maintainer authorized new surface | ✓ — maintainer GO received |
 
 ---
 

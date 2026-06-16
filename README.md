@@ -132,7 +132,7 @@ decisions; it should not absorb runtime, evaluation, writing, or design packages
 
 APE Governance was synthesized from:
 - **affaan-m/everything-claude-code** (ECC) — 60 agents, 228 skills, layered rules
-- **Hermes Sovereign Agent Stack** — production multi-agent governance with WhatsApp/Telegram/email bridges
+- **portable agent governance Agent Stack** — production multi-agent governance with WhatsApp/Telegram/email bridges
 - **APE-Community** principles — open, auditable, community-owned
 
 The key insight: most agent governance is implicit. This framework makes it explicit, auditable, and portable.

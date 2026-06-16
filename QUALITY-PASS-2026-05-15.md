@@ -25,7 +25,7 @@
 
 - Layer-3/KEEP.md, DO.md, NEVER.md, AGENT-MAPPING.md all carry consistent header format ✓
 - AGENT-MAPPING §73 credits: `affaan-m/everything-claude-code (ECC) → adapted for APE-Community` ✓
-- Attribution chain: ECC → General (Hermes sovereign) → APE-Community — clean, no gaps ✓
+- Attribution chain: ECC → General (portable agent governance) → APE-Community — clean, no gaps ✓
 - README credits same chain in §4 ✓
 
 ### License: PASS
@@ -42,7 +42,7 @@
 ### Role glossary alignment: PASS
 
 - 6 roles: Maintainer, Steward, Technical Lead, Research Lead, Governance Lead, Strategic Lead
-- Consistent with WiseGen AGENTS.md role definitions
+- Consistent with host project AGENTS.md role definitions
 - Cross-domain routing table (§33-42) in AGENT-MAPPING — well-structured ✓
 
 ### Layer-3 header format compliance (DO-03): PASS
@@ -147,9 +147,9 @@ The following are pending human action (not package defects):
 |---|---|---|
 | Chief Librarian | Attribution, license, role glossary | ✅ PASS |
 | Professor | Framework coherence, methodology | ✅ PASS |
-| Governor | Pending |
-| Magistrate | Pending |
-| High Command | Pending |
+| Operations reviewer | Pending |
+| Governance reviewer | Pending |
+| Release reviewers | Pending |
 
 ---
 
@@ -162,7 +162,7 @@ This pass closes:
 - Community naming audit
 
 Publication still requires:
-- Peer review sign-off from remaining reviewers (Governor, Magistrate, High Command)
+- Peer review sign-off from remaining reviewers (Operations reviewer, Governance reviewer, Release reviewers)
 - GitHub remote setup by user
 - Fresh-clone verification by user
 

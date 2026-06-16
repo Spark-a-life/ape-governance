@@ -85,7 +85,7 @@ Every Layer 3 artefact carries this header:
 ## Attribution
 
 Source: `affaan-m/everything-claude-code` (ECC) → adapted for APE-Community
-Original Layer 3 authored by: General (Hermes sovereign governance)
+Original Layer 3 authored by: General (portable agent governance governance)
 APE-Community adaptation: community steward review
 Framework: Agent Governance Constitution — KEEP / DO / NEVER
 
